@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(210, 210, 238);
+}
+.name{
+    width: 50%;
+}
+.lin a{
+    text-decoration: none;
+    color: red;
+}
+img{
+    width: 250px;
+    height: 250px;
+}
